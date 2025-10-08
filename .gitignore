@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/Vein360.LocalSystem.API/.vs/Vein360.LocalSystem.API
+/Vein360.LocalSystem.API/obj
+/.vs
