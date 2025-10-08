@@ -5,3 +5,6 @@
 /Vein360.LocalSystem.API/.vs/Vein360.LocalSystem.API
 /Vein360.LocalSystem.API/obj
 /.vs
+/Vein360.LocalSystem.API/bin/Debug/net9.0
+/Vein360.LocalSystem.Application/bin/Debug/net9.0
+/Vein360.LocalSystem.Application/obj

@@ -5,6 +5,10 @@ VisualStudioVersion = 17.13.35825.156 d17.13
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vein360.LocalSystem.API", "Vein360.LocalSystem.API.csproj", "{DBFCC998-1F24-4599-A9D2-8BB1B48C38B3}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vein360.LocalSystem.Application", "..\Vein360.LocalSystem.Application\Vein360.LocalSystem.Application.csproj", "{C8DBD404-576F-4081-BAA8-9EF3D0B87404}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,9 +19,16 @@ Global
 		{DBFCC998-1F24-4599-A9D2-8BB1B48C38B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DBFCC998-1F24-4599-A9D2-8BB1B48C38B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DBFCC998-1F24-4599-A9D2-8BB1B48C38B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C8DBD404-576F-4081-BAA8-9EF3D0B87404}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8DBD404-576F-4081-BAA8-9EF3D0B87404}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8DBD404-576F-4081-BAA8-9EF3D0B87404}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8DBD404-576F-4081-BAA8-9EF3D0B87404}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C8DBD404-576F-4081-BAA8-9EF3D0B87404} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {FB418555-AD6F-4930-8ABE-562DC51080E3}

@@ -1,6 +1,10 @@
+using Vein360.LocalSystem.API.Endpoints;
+using Vein360.LocalSystem.Application;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
+builder.Services.ConfigureApplication();
 
 var app = builder.Build();
 
@@ -25,6 +29,8 @@ app.MapGet("/weatherforecast", () =>
         .ToArray();
     return forecast;
 });
+
+app.MapReplenishmentEndpoints();
 
 app.Run();
 
