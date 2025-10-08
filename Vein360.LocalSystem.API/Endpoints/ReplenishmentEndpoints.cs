@@ -1,5 +1,7 @@
 ﻿
 using MediatR;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Cors;
 using Vein360.LocalSystem.Application.Common.Enums;
 using Vein360.LocalSystem.Application.Features.CreateReplenishment;
 

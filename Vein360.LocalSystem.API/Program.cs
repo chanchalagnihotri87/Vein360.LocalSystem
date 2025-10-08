@@ -6,11 +6,24 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.ConfigureApplication();
 
+var corsOrigins = builder.Configuration.GetRequiredSection("CorsOrigin").Value!.Split(",");
+
+builder.Services.AddCors();
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
 
 app.UseHttpsRedirection();
+
+app.UseCors(config =>
+{
+    config.
+    WithOrigins(corsOrigins).
+    AllowAnyHeader().
+    AllowAnyMethod();
+});
+
 
 var summaries = new[]
 {
