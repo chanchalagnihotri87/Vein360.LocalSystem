@@ -11,7 +11,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Vein360.LocalSystem.Application\Vein360.LocalSystem.Application.csproj" />
+    <ProjectReference Include="..\Core\Vein360.LocalSystem.Application\Vein360.LocalSystem.Application.csproj" />
   </ItemGroup>
 
 </Project>

@@ -8,3 +8,5 @@
 /Vein360.LocalSystem.API/bin/Debug/net9.0
 /Vein360.LocalSystem.Application/bin/Debug/net9.0
 /Vein360.LocalSystem.Application/obj
+/Core/Vein360.LocalSystem.Application/bin/Debug/net9.0
+/Core/Vein360.LocalSystem.Application/obj
