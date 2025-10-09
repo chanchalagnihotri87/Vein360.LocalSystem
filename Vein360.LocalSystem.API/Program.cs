@@ -1,3 +1,4 @@
+using Vein360.LocalSystem.API;
 using Vein360.LocalSystem.API.Endpoints;
 using Vein360.LocalSystem.Application;
 
@@ -6,24 +7,13 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.ConfigureApplication();
 
-var corsOrigins = builder.Configuration.GetRequiredSection("CorsOrigin").Value!.Split(",");
-
-builder.Services.AddCors();
-
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
 
 app.UseHttpsRedirection();
 
-app.UseCors(config =>
-{
-    config.
-    WithOrigins(corsOrigins).
-    AllowAnyHeader().
-    AllowAnyMethod();
-});
-
+app.UseApiKeyMiddleware();
 
 var summaries = new[]
 {
