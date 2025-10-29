@@ -5,10 +5,6 @@ using Vein360.LocalSystem.Application;
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
-var corsOrigins = builder.Configuration.GetRequiredSection("CorsOrigin").Value!.Split(",");
-
-builder.Services.AddCors();
-
 builder.Services.ConfigureApplication();
 
 var app = builder.Build();
@@ -38,14 +34,6 @@ app.MapGet("/weatherforecast", () =>
 });
 
 app.MapReplenishmentEndpoints();
-
-app.UseCors(config =>
-{
-    config.
-    WithOrigins(corsOrigins).
-    AllowAnyHeader().
-    AllowAnyMethod();
-});
 
 app.Run();
 
